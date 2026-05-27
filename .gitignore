@@ -1,0 +1,8 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+data/observations.pkl
+data/observations_cache/
+.streamlit/secrets.toml
+.streamlit-test.log
