@@ -1,5 +1,7 @@
 # Industry-Based PPI Monitor
 
+https://loong-kid-ppimonitoring.streamlit.app/
+
 FRED의 **Producer Price Index by Industry** (NAICS 분류, `PCU*` 시리즈 6,000+개) 를 한 화면에서 탐색하는 Streamlit 대시보드.
 
 3가지 보기 모드:
